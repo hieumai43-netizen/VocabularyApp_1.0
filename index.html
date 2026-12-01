@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Học từ vựng</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="stories.css" />
+  <link rel="manifest" href="manifest.json" />
 </head>
 <body>
 <div class="app">
@@ -17,8 +17,8 @@
   </header>
 
   <div class="modeSwitch">
-    <button id="modeStudy" class="active">📖 Học</button>
-    <button id="modeListen">🎧 Nghe</button>
+    <div class="moduleGroup curriculum"><span>📚 GIÁO TRÌNH</span><div class="moduleTabs"><button id="modeStudy" class="active">📖 Học</button><button id="modeListen">🎧 Nghe</button></div></div>
+    <div class="moduleGroup expansion"><span>📖 HỌC QUA TRUYỆN</span><div class="moduleTabs"><button id="modeStory">📖 Truyện</button><button id="modeIdeas">💡 Ý tưởng</button></div></div>
   </div>
 
   <div class="filters">
@@ -112,6 +112,8 @@
     </section>
   </main>
 
+  <main id="storyMode" class="hidden"></main>
+  <main id="ideasMode" class="hidden"></main>
   <nav>
     <button>⌂<br>Trang chủ</button>
     <button>☷<br>Danh mục</button>
@@ -122,5 +124,6 @@
 </div>
 <script src="data.js"></script>
 <script src="script.js"></script>
+<script src="stories.js"></script>
 </body>
 </html>

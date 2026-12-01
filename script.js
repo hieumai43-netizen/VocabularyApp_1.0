@@ -222,6 +222,7 @@ function searchVocabulary() {
     return;
   }
 
+  window.closeExtraModule?.();
   stopAutoListen();
 
   if (result.lang && langConfigs[result.lang] && $("langSelect")) {
@@ -650,6 +651,7 @@ function showListenChoices() {
 }
 
 function switchToStudy() {
+  window.closeExtraModule?.();
   currentMode = "study";
   stopAutoListen();
   hideListenChoices();
@@ -665,6 +667,7 @@ function switchToStudy() {
 }
 
 function switchToListen(plan) {
+  window.closeExtraModule?.();
   currentMode = "listen";
   if (plan) currentListenPlan = plan;
   hideListenChoices();
